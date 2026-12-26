@@ -1,0 +1,8 @@
+__pycache__/
+
+dist/
+
+*.whl
+*.egg-info
+
+提交git流程.md
