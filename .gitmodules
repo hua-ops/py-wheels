@@ -1,3 +1,6 @@
 [submodule "packages/onnxruntime-1.16.0/onnxruntime"]
 	path = packages/onnxruntime-1.16.0/onnxruntime
 	url = https://github.com/microsoft/onnxruntime.git
+[submodule "packages/onnxruntime-1.20.2/onnxruntime"]
+	path = packages/onnxruntime-1.20.2/onnxruntime
+	url = https://github.com/microsoft/onnxruntime.git
